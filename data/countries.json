@@ -1,7 +1,7 @@
 {
   "source": "https://trade-analytics.commerce.gov.in/public/country",
-  "lastUpdated": "2026-11-16T11:19:45.553Z",
-  "note": "Scraped 64/240 countries. Failed: Anguilla, Antigua and Barbuda, Argentina, Armenia, Aruba, Australia, Austria, Azerbaijan, Bahamas, Bahrain, Bangladesh, Barbados, Belarus, Belgium, Belize, Benin, Bermuda, Bhutan, Bolivia, Bosnia and Herz., Cambodia, Cameroon, Canada, Cape Verde, Cayman Is., Central African Republic, Chad, Chile, China, Christmas Island, Cocos (Keeling) Islands, Colombia, Comoros, Congo, Cook Islands, Costa Rica, Cote D' Ivoire, Croatia, Cuba, Curacao, Dominican Rep., Ecuador, Egypt, El Salvador, Eq. Guinea, Eritrea, Estonia, Ethiopia, Falkland Islands, Faroe Islands, Fiji, Finland, France, French Guiana, French Polynesia, Gabon, Gambia, Georgia, Germany, Guatemala, Guernsey, Guinea, Guinea-Bissau, Guyana, Haiti, Holy See (Vatican City State), Honduras, Hong Kong, Hungary, Iceland, Indonesia, Iran, Iraq, Ireland, Israel, Italy, Jamaica, Japan, Jersey, Kuwait, Kyrgyzstan, Lao PDR, Latvia, Lebanon, Lesotho, Liberia, Libya, Liechtenstein, Lithuania, Luxembourg, Macao, China, Madagascar, Malawi, Malaysia, Maldives, Mali, Malta, Marshall Islands, Monaco, Mongolia, Montenegro, Montserrat, Morocco, Mozambique, Myanmar, Namibia, Nauru, Nepal, Netherlands, Netherlands Antilles, New Caledonia, New Zealand, Nicaragua, Niger, Nigeria, Niue Island, N. Mariana Is., Norfolk Island, Papua New Guinea, Paraguay, Peru, Philippines, Pitcairn Islands, Poland, Portugal, Puerto Rico, Qatar, Republic of Palau, Reunion, Romania, Russia, Rwanda, Saint Helena, Saint Kitts and Nevis, Saint Lucia, Saint Pierre and Miquelon, Seychelles, Sierra Leone, Singapore, Sint Maarten, Slovakia, Slovenia, Solomon Is., Somalia, South Africa, Spain, Sri Lanka, S. Sudan, Sudan, Suriname, Svalbard, Swaziland, Sweden, Switzerland, Syrian Arab Republic (Syria), Tokelau, Trinidad and Tobago, Tunisia, Turkey, Turkmenistan, Turks and Caicos Islands, Tuvalu, Uganda, Ukraine, United Arab Emirates, United Kingdom, United Republic of Tanzania, United States of America, Uruguay, Uzbekistan, Vanuatu, Venezuela, Vietnam, Virgin Islands (UK), Virgin Islands (US), Western Sahara",
+  "lastUpdated": "2026-11-23T12:28:30.663Z",
+  "note": "Scraped 66/240 countries. Failed: Anguilla, Antigua and Barbuda, Argentina, Armenia, Aruba, Australia, Austria, Azerbaijan, Bahamas, Bahrain, Bangladesh, Barbados, Belarus, Belgium, Belize, Benin, Bermuda, Bhutan, Bolivia, Bosnia and Herz., Cambodia, Cameroon, Canada, Cape Verde, Cayman Is., Central African Republic, Chad, Chile, China, Christmas Island, Cocos (Keeling) Islands, Colombia, Comoros, Congo, Cook Islands, Costa Rica, Cote D' Ivoire, Croatia, Curacao, Dominica, Dominican Rep., Ecuador, Egypt, El Salvador, Eq. Guinea, Eritrea, Estonia, Ethiopia, Falkland Islands, Faroe Islands, Fiji, Finland, France, French Guiana, French Polynesia, Gabon, Gambia, Georgia, Guam, Guatemala, Guernsey, Guinea, Guinea-Bissau, Guyana, Haiti, Holy See (Vatican City State), Honduras, Hong Kong, Hungary, Iceland, Indonesia, Iran, Iraq, Ireland, Israel, Italy, Jamaica, Jersey, Korea (south), Kuwait, Kyrgyzstan, Lao PDR, Latvia, Lebanon, Lesotho, Liberia, Libya, Liechtenstein, Lithuania, Luxembourg, Macao, China, Madagascar, Malawi, Malaysia, Maldives, Mali, Malta, Moldova, Monaco, Mongolia, Montenegro, Montserrat, Morocco, Mozambique, Myanmar, Namibia, Nauru, Nepal, Netherlands, Netherlands Antilles, New Caledonia, New Zealand, Nicaragua, Niger, Nigeria, Niue Island, Palestine, Panama, Papua New Guinea, Paraguay, Peru, Philippines, Pitcairn Islands, Poland, Portugal, Puerto Rico, Qatar, Republic of Palau, Reunion, Romania, Russia, Rwanda, Saint Helena, Saint Kitts and Nevis, Saint Lucia, Serbia, Seychelles, Sierra Leone, Singapore, Sint Maarten, Slovakia, Slovenia, Solomon Is., Somalia, South Africa, Spain, Sri Lanka, S. Sudan, Sudan, Suriname, Svalbard, Swaziland, Sweden, Tokelau, Tonga, Trinidad and Tobago, Tunisia, Turkey, Turkmenistan, Turks and Caicos Islands, Tuvalu, Uganda, Ukraine, United Arab Emirates, United Kingdom, United Republic of Tanzania, United States of America, Uruguay, Uzbekistan, Vanuatu, Venezuela, Vietnam, Western Sahara, Zimbabwe",
   "countries": [
     {
       "country": "Afghanistan",
@@ -199,6 +199,21 @@
       "topImportCommodityValueUSDMillion": 0.63
     },
     {
+      "country": "Cuba",
+      "rankInExport": 170,
+      "rankInImport": 157,
+      "totalExportUSDMillion": 19.34,
+      "totalImportUSDMillion": 5.07,
+      "tradeBalanceUSDMillion": 14.28,
+      "exportGrowthPercent": 54.57,
+      "shareInIndiaImportPercent": 0,
+      "shareInIndiaExportPercent": 0,
+      "topExportCommodity": "30-Pharmaceutical products",
+      "topExportCommodityValueUSDMillion": 3.89,
+      "topImportCommodity": "30-Pharmaceutical products",
+      "topImportCommodityValueUSDMillion": 2.09
+    },
+    {
       "country": "Cyprus",
       "rankInExport": 140,
       "rankInImport": 127,
@@ -274,19 +289,19 @@
       "topImportCommodityValueUSDMillion": 9.64
     },
     {
-      "country": "Dominica",
-      "rankInExport": 180,
-      "rankInImport": 195,
-      "totalExportUSDMillion": 10.66,
-      "totalImportUSDMillion": 0.36,
-      "tradeBalanceUSDMillion": 10.3,
-      "exportGrowthPercent": 211.19,
-      "shareInIndiaImportPercent": 0,
-      "shareInIndiaExportPercent": 0,
+      "country": "Germany",
+      "rankInExport": 6,
+      "rankInImport": 12,
+      "totalExportUSDMillion": 11352.19,
+      "totalImportUSDMillion": 19869.18,
+      "tradeBalanceUSDMillion": -8516.99,
+      "exportGrowthPercent": 8.97,
+      "shareInIndiaImportPercent": 2.63,
+      "shareInIndiaExportPercent": 2.55,
       "topExportCommodity": "85-Electrical machinery and equipment and parts thereof; sound recorders and reproducers, television image and sound recorders and reproducers,and parts.",
-      "topExportCommodityValueUSDMillion": 6.25,
-      "topImportCommodity": "74-Copper and articles thereof.",
-      "topImportCommodityValueUSDMillion": 0.24
+      "topExportCommodityValueUSDMillion": 1765.22,
+      "topImportCommodity": "84-Nuclear reactors, boilers, machinery and mechanical appliances; parts thereof.",
+      "topImportCommodityValueUSDMillion": 5322.66
     },
     {
       "country": "Ghana",
@@ -379,19 +394,19 @@
       "topImportCommodityValueUSDMillion": 1.5
     },
     {
-      "country": "Guam",
-      "rankInExport": 206,
-      "rankInImport": 217,
-      "totalExportUSDMillion": 1.21,
-      "totalImportUSDMillion": 0,
-      "tradeBalanceUSDMillion": 1.21,
-      "exportGrowthPercent": 123.73,
-      "shareInIndiaImportPercent": 0,
-      "shareInIndiaExportPercent": 0,
-      "topExportCommodity": "84-Nuclear reactors, boilers, machinery and mechanical appliances; parts thereof.",
-      "topExportCommodityValueUSDMillion": 0.69,
+      "country": "Japan",
+      "rankInExport": 20,
+      "rankInImport": 10,
+      "totalExportUSDMillion": 6121.11,
+      "totalImportUSDMillion": 20877.1,
+      "tradeBalanceUSDMillion": -14755.99,
+      "exportGrowthPercent": 4.99,
+      "shareInIndiaImportPercent": 2.76,
+      "shareInIndiaExportPercent": 1.38,
+      "topExportCommodity": "87-Vehicles other than railway or tramway rolling stock, and parts and accessories thereof.",
+      "topExportCommodityValueUSDMillion": 1089.22,
       "topImportCommodity": "84-Nuclear reactors, boilers, machinery and mechanical appliances; parts thereof.",
-      "topImportCommodityValueUSDMillion": 0
+      "topImportCommodityValueUSDMillion": 3869.77
     },
     {
       "country": "Jordan",
@@ -469,19 +484,19 @@
       "topImportCommodityValueUSDMillion": 0
     },
     {
-      "country": "Korea (south)",
-      "rankInExport": 22,
-      "rankInImport": 9,
-      "totalExportUSDMillion": 6016.11,
-      "totalImportUSDMillion": 21160.45,
-      "tradeBalanceUSDMillion": -15144.34,
-      "exportGrowthPercent": 0.83,
-      "shareInIndiaImportPercent": 2.8,
-      "shareInIndiaExportPercent": 1.35,
+      "country": "Marshall Islands",
+      "rankInExport": 212,
+      "rankInImport": 160,
+      "totalExportUSDMillion": 0.48,
+      "totalImportUSDMillion": 4.57,
+      "tradeBalanceUSDMillion": -4.09,
+      "exportGrowthPercent": -83.14,
+      "shareInIndiaImportPercent": 0,
+      "shareInIndiaExportPercent": 0,
       "topExportCommodity": "84-Nuclear reactors, boilers, machinery and mechanical appliances; parts thereof.",
-      "topExportCommodityValueUSDMillion": 1014.03,
-      "topImportCommodity": "85-Electrical machinery and equipment and parts thereof; sound recorders and reproducers, television image and sound recorders and reproducers,and parts.",
-      "topImportCommodityValueUSDMillion": 5544.06
+      "topExportCommodityValueUSDMillion": 0.19,
+      "topImportCommodity": "35-Albuminoidal substances; modified starches; glues; enzymes.",
+      "topImportCommodityValueUSDMillion": 1.76
     },
     {
       "country": "Martinique",
@@ -574,19 +589,34 @@
       "topImportCommodityValueUSDMillion": 0
     },
     {
-      "country": "Moldova",
-      "rankInExport": 178,
-      "rankInImport": 194,
-      "totalExportUSDMillion": 11.45,
+      "country": "N. Mariana Is.",
+      "rankInExport": 221,
+      "rankInImport": 193,
+      "totalExportUSDMillion": 0.12,
       "totalImportUSDMillion": 0.37,
-      "tradeBalanceUSDMillion": 11.08,
-      "exportGrowthPercent": 19.28,
+      "tradeBalanceUSDMillion": -0.25,
+      "exportGrowthPercent": 52.28,
       "shareInIndiaImportPercent": 0,
       "shareInIndiaExportPercent": 0,
-      "topExportCommodity": "30-Pharmaceutical products",
-      "topExportCommodityValueUSDMillion": 3.81,
-      "topImportCommodity": "10-Cereals.",
-      "topImportCommodityValueUSDMillion": 0.25
+      "topExportCommodity": "68-Articles of stone, plaster, cement, asbestos, mica or similar materials.",
+      "topExportCommodityValueUSDMillion": 0.05,
+      "topImportCommodity": "88-Aircraft, spacecraft, and parts thereof.",
+      "topImportCommodityValueUSDMillion": 0.29
+    },
+    {
+      "country": "Norfolk Island",
+      "rankInExport": 208,
+      "rankInImport": 203,
+      "totalExportUSDMillion": 0.96,
+      "totalImportUSDMillion": 0.19,
+      "tradeBalanceUSDMillion": 0.77,
+      "exportGrowthPercent": 57.05,
+      "shareInIndiaImportPercent": 0,
+      "shareInIndiaExportPercent": 0,
+      "topExportCommodity": "61-Articles of apparel and clothing accessories, knitted or corcheted.",
+      "topExportCommodityValueUSDMillion": 0.6,
+      "topImportCommodity": "84-Nuclear reactors, boilers, machinery and mechanical appliances; parts thereof.",
+      "topImportCommodityValueUSDMillion": 0.07
     },
     {
       "country": "North Macedonia",
@@ -664,34 +694,19 @@
       "topImportCommodityValueUSDMillion": 0.23
     },
     {
-      "country": "Palestine",
-      "rankInExport": 234,
-      "rankInImport": 197,
+      "country": "Saint Pierre and Miquelon",
+      "rankInExport": 0,
+      "rankInImport": 0,
       "totalExportUSDMillion": 0,
-      "totalImportUSDMillion": 0.3,
-      "tradeBalanceUSDMillion": -0.3,
-      "exportGrowthPercent": -100,
+      "totalImportUSDMillion": 0,
+      "tradeBalanceUSDMillion": 0,
+      "exportGrowthPercent": 2024,
       "shareInIndiaImportPercent": 0,
       "shareInIndiaExportPercent": 0,
-      "topExportCommodity": "44-Wood and articles of wood; wood charcoal.",
+      "topExportCommodity": "Top imported commodity (USD million)\nShare in India (Import)%",
       "topExportCommodityValueUSDMillion": 0,
-      "topImportCommodity": "08-Edible fruit and nuts; peel or citrus fruit or melons.",
-      "topImportCommodityValueUSDMillion": 0.3
-    },
-    {
-      "country": "Panama",
-      "rankInExport": 99,
-      "rankInImport": 81,
-      "totalExportUSDMillion": 305.91,
-      "totalImportUSDMillion": 325.11,
-      "tradeBalanceUSDMillion": -19.2,
-      "exportGrowthPercent": 11.98,
-      "shareInIndiaImportPercent": 0.04,
-      "shareInIndiaExportPercent": 0.07,
-      "topExportCommodity": "87-Vehicles other than railway or tramway rolling stock, and parts and accessories thereof.",
-      "topExportCommodityValueUSDMillion": 80.04,
-      "topImportCommodity": "27-Mineral fuels, mineral oils and products of their distillation; bituminous substances; mineral waxes.",
-      "topImportCommodityValueUSDMillion": 138.98
+      "topImportCommodity": "Share in India (Import)%",
+      "topImportCommodityValueUSDMillion": 0
     },
     {
       "country": "Saint Vincent and Grenadines",
@@ -784,19 +799,34 @@
       "topImportCommodityValueUSDMillion": 499.47
     },
     {
-      "country": "Serbia",
-      "rankInExport": 128,
-      "rankInImport": 131,
-      "totalExportUSDMillion": 121.38,
-      "totalImportUSDMillion": 41.69,
-      "tradeBalanceUSDMillion": 79.7,
-      "exportGrowthPercent": 25.23,
-      "shareInIndiaImportPercent": 0.01,
-      "shareInIndiaExportPercent": 0.03,
-      "topExportCommodity": "84-Nuclear reactors, boilers, machinery and mechanical appliances; parts thereof.",
-      "topExportCommodityValueUSDMillion": 28.67,
-      "topImportCommodity": "85-Electrical machinery and equipment and parts thereof; sound recorders and reproducers, television image and sound recorders and reproducers,and parts.",
-      "topImportCommodityValueUSDMillion": 24.72
+      "country": "Switzerland",
+      "rankInExport": 50,
+      "rankInImport": 13,
+      "totalExportUSDMillion": 1228.71,
+      "totalImportUSDMillion": 18317.64,
+      "tradeBalanceUSDMillion": -17088.93,
+      "exportGrowthPercent": -26.31,
+      "shareInIndiaImportPercent": 2.43,
+      "shareInIndiaExportPercent": 0.28,
+      "topExportCommodity": "29-Organic chemicals",
+      "topExportCommodityValueUSDMillion": 577.49,
+      "topImportCommodity": "71-Natural or cultured pearls,precious or semiprecious stones,pre.metals,clad with pre.metal and artcls thereof;imit.jewlry;coin.",
+      "topImportCommodityValueUSDMillion": 14829.63
+    },
+    {
+      "country": "Syrian Arab Republic (Syria)",
+      "rankInExport": 143,
+      "rankInImport": 146,
+      "totalExportUSDMillion": 82.54,
+      "totalImportUSDMillion": 18.41,
+      "tradeBalanceUSDMillion": 64.13,
+      "exportGrowthPercent": 24.23,
+      "shareInIndiaImportPercent": 0,
+      "shareInIndiaExportPercent": 0.02,
+      "topExportCommodity": "10-Cereals.",
+      "topExportCommodityValueUSDMillion": 23.92,
+      "topImportCommodity": "51-Wool, fine or coarse animal hair, horsehair yarn and woven fabric.",
+      "topImportCommodityValueUSDMillion": 17.36
     },
     {
       "country": "Taiwan",
@@ -874,19 +904,34 @@
       "topImportCommodityValueUSDMillion": 304.6
     },
     {
-      "country": "Tonga",
-      "rankInExport": 200,
-      "rankInImport": 1.66,
-      "totalExportUSDMillion": 1.66,
-      "totalImportUSDMillion": 0,
-      "tradeBalanceUSDMillion": 1.66,
-      "exportGrowthPercent": 96.45,
+      "country": "Virgin Islands (UK)",
+      "rankInExport": 204,
+      "rankInImport": 174,
+      "totalExportUSDMillion": 1.47,
+      "totalImportUSDMillion": 2.03,
+      "tradeBalanceUSDMillion": -0.56,
+      "exportGrowthPercent": -17.45,
       "shareInIndiaImportPercent": 0,
       "shareInIndiaExportPercent": 0,
-      "topExportCommodity": "84-Nuclear reactors, boilers, machinery and mechanical appliances; parts thereof.",
-      "topExportCommodityValueUSDMillion": 0.33,
-      "topImportCommodity": "Share in India (Import)%",
-      "topImportCommodityValueUSDMillion": 0
+      "topExportCommodity": "87-Vehicles other than railway or tramway rolling stock, and parts and accessories thereof.",
+      "topExportCommodityValueUSDMillion": 0.54,
+      "topImportCommodity": "79-Zinc and articles thereof.",
+      "topImportCommodityValueUSDMillion": 1.52
+    },
+    {
+      "country": "Virgin Islands (US)",
+      "rankInExport": 172,
+      "rankInImport": 191,
+      "totalExportUSDMillion": 14.88,
+      "totalImportUSDMillion": 0.47,
+      "tradeBalanceUSDMillion": 14.41,
+      "exportGrowthPercent": 201.17,
+      "shareInIndiaImportPercent": 0,
+      "shareInIndiaExportPercent": 0,
+      "topExportCommodity": "71-Natural or cultured pearls,precious or semiprecious stones,pre.metals,clad with pre.metal and artcls thereof;imit.jewlry;coin.",
+      "topExportCommodityValueUSDMillion": 13.34,
+      "topImportCommodity": "71-Natural or cultured pearls,precious or semiprecious stones,pre.metals,clad with pre.metal and artcls thereof;imit.jewlry;coin.",
+      "topImportCommodityValueUSDMillion": 0.26
     },
     {
       "country": "Wallis and Futuna",
@@ -947,21 +992,6 @@
       "topExportCommodityValueUSDMillion": 71.95,
       "topImportCommodity": "71-Natural or cultured pearls,precious or semiprecious stones,pre.metals,clad with pre.metal and artcls thereof;imit.jewlry;coin.",
       "topImportCommodityValueUSDMillion": 164.77
-    },
-    {
-      "country": "Zimbabwe",
-      "rankInExport": 119,
-      "rankInImport": 149,
-      "totalExportUSDMillion": 173.59,
-      "totalImportUSDMillion": 13.68,
-      "tradeBalanceUSDMillion": 159.91,
-      "exportGrowthPercent": 30.72,
-      "shareInIndiaImportPercent": 0,
-      "shareInIndiaExportPercent": 0.04,
-      "topExportCommodity": "30-Pharmaceutical products",
-      "topExportCommodityValueUSDMillion": 94.18,
-      "topImportCommodity": "24-Tobacco and manufactured tobacco substitutes.",
-      "topImportCommodityValueUSDMillion": 11.42
     }
   ]
 }
